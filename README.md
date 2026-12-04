@@ -109,6 +109,12 @@ results/<Red>/<PSO|PSO_VCH>/p<partículas>_i<iteraciones>_c1-<c1>_c2-<c2>_w<w>_k
 └── docs/          # Memoria en LaTeX
 ```
 
+## Licencia
+
+El código se distribuye bajo licencia MIT (ver `LICENSE`).
+La memoria y las figuras propias, bajo CC BY-NC 4.0.
+El material de terceros conserva sus propias licencias.
+
 ## Notas
 
 - `main.py` usa los datos de carbono guardados en `resources/topologies/Historic_Carbon_Intensity/`; no consulta ninguna API.
