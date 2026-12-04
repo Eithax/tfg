@@ -111,7 +111,7 @@ results/<Red>/<PSO|PSO_VCH>/p<partículas>_i<iteraciones>_c1-<c1>_c2-<c2>_w<w>_k
 
 ## Licencia
 
-- El código se distribuye bajo licencia MIT (ver `LICENSE`).
+- El código se distribuye bajo licencia GPL 3.0 (ver `LICENSE`).
 - La memoria y las figuras propias, bajo CC BY-NC 4.0.
 - El material de terceros conserva sus propias licencias.
 
